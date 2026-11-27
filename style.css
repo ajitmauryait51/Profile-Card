@@ -1,0 +1,182 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/*  Dark mode is the default */
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    font-family:cursive;
+    background: linear-gradient(180deg, #9a83ac, #6103c5);
+}
+
+/* Theme buttons */
+.theme-buttons {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;    
+}
+
+.theme-btn {
+    padding: 8px 18px;
+    font-size: 14px;
+    color: #ffffff;
+    background-color: #2d3441;
+    border: 1px solid #4a5366;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+/*  Card */
+.card {
+    width: 100%;
+    max-width: 320px;
+    background-color: #2d3441;
+    border-radius: 24px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+    overflow: hidden;
+    text-align: center;
+}
+
+.card-top {
+    padding: 30px 25px 25px 25px;
+}
+
+/* Avatar */
+.avatar {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    border: 3px solid #f4a08c;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+/* Dark mode: show dark.jpg, hide light.jpg */
+.dark-img {
+    display: inline-block;
+}
+
+.light-img {
+    display: none;
+}
+
+/* Text */
+.name {
+    font-size: 24px;
+    color: #ffffff;
+    margin-bottom: 12px;
+}
+
+.bio {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #9aa5b8;
+    margin-bottom: 20px;
+}
+
+/* "Get in touch" button */
+.contact-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 22px;
+    font-size: 14px;
+    color: #ffffff;
+    background-color: #3a4252;
+    border: 1px solid #4a5366;
+    border-radius: 25px;
+    text-decoration: none;
+}
+
+.contact-icon {
+    width: 18px;
+    height: 18px;    
+}
+
+/* Social icons section */
+.card-bottom {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    padding: 18px;
+    background-color: #242a35;
+}
+
+.social-link {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 36px;
+    height: 36px;
+    background-color: #3a4252;
+    border-radius: 50%;
+}
+
+.social-icon {
+    width: 18px;
+    height: 18px;
+}
+
+/* LIGHT MODE */
+/* These rules only apply when <body> has the class "light-mode" */
+
+body.light-mode {
+    background: linear-gradient(15deg, #9eceea, #0762da);
+}
+
+body.light-mode .card {
+    background-color: #ffffff;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+body.light-mode .name {
+    color: #2d3441;
+}
+
+body.light-mode .bio {
+    color: #6b7280;
+}
+
+body.light-mode .bio-link {
+    color: #d6455d;
+}
+
+body.light-mode .avatar {
+    border-color: #f48fb1;
+}
+
+/* Light mode: show light.jpg, hide dark.jpg */
+body.light-mode .dark-img {
+    display: none;
+}
+
+body.light-mode .light-img {
+    display: inline-block;
+}
+
+/* Icons are white, so buttons stay dark to keep them visible */
+body.light-mode .contact-btn {
+    background-color: #2d3441;
+    border-color: #2d3441;
+}
+
+body.light-mode .card-bottom {
+    background-color: #f1f3f6;
+}
+
+body.light-mode .social-link {
+    background-color: #2d3441;
+}
+
+body.light-mode .theme-btn {
+    color: #2d3441;
+    background-color: #ffffff;
+    border-color: #e0c9d0;
+}
